@@ -15,6 +15,7 @@ en:
   vectorDescription: "Vector is an interior design company that offers design and decoration services for homes and offices. The website was developed with Next.js, and it is optimized for SEO and performance."
   umaCasinoDescription: "UMA Casino is a software development project for the Monteávila University, which consists of the implementation of a digital casino. The project was developed mainly in Python."
   strawberryDescription: "Open Source bug fixing contribution. Strawberry GraphQL is a Python library for creating GraphQL APIs."
+  "nexoDescription": "Nexo Robotica is an Argentina based company that specializes in telecommunication infrastructure, digital marketing and legal services. The website was developed with Next.js, and it's statically deployed to a CDN for optimal performance and SEO."
   contact: "Contact"
 es:
   aboutMe: "Sobre mí"
@@ -32,5 +33,6 @@ es:
   projects: "Proyectos"
   vectorDescription: "Vector es una empresa de diseño de interiores que ofrece servicios de diseño y decoración para hogares y oficinas. El sitio web fue desarrollado con Next.js, y está optimizado para SEO y rendimiento."
   umaCasinoDescription: "UMA Casino es un proyecto de desarrollo de software para la Universidad Monteávila, que consiste en la implementación de un casino digital. El proyecto fue desarrollado principalmente en Python."
+  nexoDescription: "Nexo Robótcia es una empresa argentina que se especializa en infraestructura de telecomunicaciones, marketing digital y servicios legales. El sitio web fue desarrollado con Next.js, y está estáticamente desplegado en un CDN para un rendimiento y SEO óptimos."
   strawberryDescription: "Contribución Open Source de correción de bugs. Strawberry GraphQL es una librería de Python para crear APIs GraphQL."
   contact: "Contacto"
